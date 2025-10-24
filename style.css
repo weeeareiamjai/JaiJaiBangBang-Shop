@@ -1,0 +1,195 @@
+body {
+  background: #f7f7f7;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Layout สินค้า */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* แถวละ 3 ช่อง */
+  gap: 20px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* มือถือเหลือ 2 ช่อง */
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Card ของสินค้า */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.1rem;
+}
+
+.product-card p {
+  color: #555;
+  font-weight: bold;
+}
+
+.product-card button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.product-card button:hover {
+  background: #333;
+}
+
+/* 🚩 FOOTER STYLES 🚩 */
+
+footer {
+  background: #e6e7d6f5; 
+  color: #111;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 150px;
+}
+
+.join-club {
+  flex: 2; /* ให้คอลัมน์แรกกว้างเป็นสองเท่า */
+}
+
+.footer-col h3 {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul a {
+  color: #111;
+  text-decoration: none;
+  font-size: 0.95em;
+}
+
+/* สไตล์สำหรับฟอร์มอีเมล */
+.email-form {
+  display: flex;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #111;
+  padding-bottom: 5px;
+}
+
+.email-form input {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  padding: 5px 0;
+  outline: none;
+}
+
+.email-form button {
+  background: none;
+  border: none;
+  color: #111;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+/* สไตล์ข้อความ opt-in และ checkbox */
+.opt-in-text {
+  font-size: 0.8em;
+  color: #555;
+  margin-top: 5px;
+}
+/* สไตล์ Checkbox ให้จัดวางสวยงาม */
+.join-club label {
+    display: flex;
+    align-items: center;
+    font-size: 0.8em;
+    color: #555;
+}
+.join-club input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+
+/* ส่วนล่างสุด: Social Media และ Copyright */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-icons a {
+  margin-right: 15px;
+}
+
+.copyright {
+  font-size: 0.85em;
+}
+
+/* Responsive สำหรับมือถือ */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-col {
+    margin-bottom: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+  
+  .social-icons {
+      margin-bottom: 15px;
+  }
+}
